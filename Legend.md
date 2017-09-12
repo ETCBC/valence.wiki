@@ -13,11 +13,11 @@ di | exactly one | yes  | irrelevant | see note 1
 db | exactly one | none | benefactive adjunct | see note 2
 dp | exactly one | none | locative | see note 3
 dc | exactly one | none | other | see note 4
-n. | multiple, the non-principal is an NP | see note 5, 6, 7
-l. | multiple, the non-principal is an L-complement | see note 5, 6, 7, 8
-k. | multiple, the non-principal is an K-complement | see note 5, 6, 7, 8
-i. | multiple, the non-principal is an *infinitive object clause* | see note 5, 6, 7, 9
-c. | multiple, the non-principal is a normal *object clause* | see note 5, 6, 7, 10
+n. | multiple, the non-principal is an NP | | | see note 5, 6, 7
+l. | multiple, the non-principal is an L-complement | | | see note 5, 6, 7, 8
+k. | multiple, the non-principal is an K-complement | | | see note 5, 6, 7, 8
+i. | multiple, the non-principal is an *infinitive object clause* | | | see note 5, 6, 7, 9
+c. | multiple, the non-principal is a normal *object clause* | | | see note 5, 6, 7, 10
 
 ## Notes
 
