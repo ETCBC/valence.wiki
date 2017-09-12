@@ -1,9 +1,7 @@
 ### [Readme](https://github.com/ETCBC/valence)
 
+### [Legend](Legend)
+
 ### Flow charts
-
-##### [Legend](Legend)
-
----|---|---
-[NTN](Flowcharts/NTN)|נתן|give
+* [NTN](Flowcharts/NTN) - נתן - *give*
 
