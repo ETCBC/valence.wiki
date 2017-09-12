@@ -1,10 +1,6 @@
-# NTN - נתן
+# [NTN - נתן](https://shebanq.ancient-data.org/hebrew/word?version=4b&id=1NTNv)
 
-Flowchart:
-
----|---|---
-test | a | b
-
+label | nota bene | meaning
 ---|---|---
 -- |   |(act of) producing; yielding; giving (in itself)
 -i |   |produce for; yield for; give to *indirect object*
