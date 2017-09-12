@@ -1,7 +1,7 @@
 
 * [Home](Home)
 * [Discussion](Discussion)
-* [Sources](https://github.com/ETCBC/valence)
+* [Sources](Sources)
 
 ### [Legend](Legend)
 
