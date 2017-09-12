@@ -1,4 +1,5 @@
-# [NTN - נתן](https://shebanq.ancient-data.org/hebrew/word?version=4b&id=1NTNv)
+title: [NTN - נתן](https://shebanq.ancient-data.org/hebrew/word?version=4b&id=1NTNv)
+---
 
 label | nota bene | meaning
 ---|---|---
