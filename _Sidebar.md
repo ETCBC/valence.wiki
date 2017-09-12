@@ -3,5 +3,5 @@
 ### [Legend](Legend)
 
 ### Flow charts
-* [NTN](Flowcharts/NTN) - נתן - *give*
+* [NTN](FC_NTN) - נתן - *give*
 
