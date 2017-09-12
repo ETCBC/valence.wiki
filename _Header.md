@@ -1,3 +1,0 @@
----
-![fabric](Images/tfSmall.png)
----
