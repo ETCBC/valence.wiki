@@ -3,6 +3,33 @@
 ![fabric](Images/ValenceNTN.png)
 ![fabric](Images/tfSmall.png)
 
-See the side bar for a list of verbs
-with a flow chart.
+# Verbal valence
+Here we explain the idea of using verbal valence for differentiating between verb meanings, and we show an implementation of that idea in software, using the ETCBC linguistic text database of the Hebrew Bible as source, and the website SHEBANQ as place to show results.
 
+## Idea and Discussion
+The basic idea is simple, but there are a few challenges when implementing those.
+
+Read more ... [Discussion](Discussion)
+
+## Sources
+Everything that is needed to reproduce the results is available as open source software and as open data.
+
+Read more ... [README](https://github.com/ETCBC/valence)
+
+## Legend
+Our program analyses the context of each verb occurrence.
+The result of the analysis is a *label*, which codes the number and nature of the constituents found in the context.
+
+We refer to those labels in the annotations we generate and in the flow charts we define.
+
+Read more ... [Legend](Legend)
+
+## Flowcharts
+For some verbs we have concrete flowcharts, mapping the *label* to meanings.
+
+See the *side bar* for a list of verbs with a flow chart.
+
+## Results
+The results of context analysis are stored as
+[annotations]() to the website
+[SHEBANQ](https://shebanq.ancient-data.org).
