@@ -22,16 +22,3 @@ These notebooks are executable, self documenting Python programs.
 ## Wiki
 This github repository has an associated **wiki** which contains the flowcharts of individual verbs.
 
-## Showcasing
-We show the results in 
-[SHEBANQ](https://shebanq.ancient-data.org), the website of the ETCBC that exposes its Hebrew Text Database in such a way
-that users can query it, save their queries, add manual annotations and even upload bulks of generated annotations.
-That is exactly what we do: the valency results are visible in SHEBANQ in notes view, so that every outcome can be viewed in context.
-This is a
-[persistent link](https://shebanq.ancient-data.org/hebrew/note?version=4b&id=Mnx2YWxlbmNl&tp=txt_tb1&nget=v)
-to this annotation set on SHEBANQ.
-
-SHEBANQ is hosted by
-[DANS](https://dans.knaw.nl/en/front-page?set_language=en).
-
-

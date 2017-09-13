@@ -44,4 +44,9 @@ See the *side bar* for a list of verbs with a flow chart.
 The results of context analysis are stored as
 [annotations](https://shebanq.ancient-data.org/hebrew/note?version=4b&id=Mnx2YWxlbmNl&tp=txt_tb1&nget=v)
 to the website
-[SHEBANQ](https://shebanq.ancient-data.org).
+[SHEBANQ](https://shebanq.ancient-data.org)
+hosted by
+[DANS](https://dans.knaw.nl/en/front-page?set_language=en).
+
+Read more ... [Results](Results)
+
