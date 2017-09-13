@@ -14,11 +14,16 @@ but 4b is the newest version that shows in SHEBANQ, hence we use 4c.
 
 ## Tools
 This works makes use of the tool
-[text-fabric](https://github.com/ETCBC/text-fabric), which is a data model, file format and software package to deal with 
+[text-fabric](https://github.com/ETCBC/text-fabric), which is a
+[data model](https://github.com/ETCBC/text-fabric/wiki/Data-model),
+[file format](https://github.com/ETCBC/text-fabric/wiki/File-formats) and
+[software package](https://pypi.python.org/pypi/text-fabric) to deal with 
 ancient texts and linguistic annotations.
-This tool is employed in two *Jupyter notebooks*, residing in this repository.
+This tool is employed in two *Jupyter notebooks*, residing in this
+[repository](https://github.com/ETCBC/valence/tree/master/notebooks).
 These notebooks are executable, self documenting Python programs.
 
 ## Wiki
 This github repository has an associated **wiki** which contains the flowcharts of individual verbs.
+You are reading it now. See the sidebar for a list of flowcharts.
 
