@@ -1,6 +1,4 @@
-# Corrections and enrichment
-
-# Corrections and enrichment
+# Correction and enrichment
 
 In order to do
 [flowchart analysis](https://github.com/ETCBC/valence/blob/master/notebooks/flowchart.ipynb)
@@ -20,7 +18,7 @@ The correction workflow comes first.
 The enrichment workflow makes use of the corrected features.
 The flowchart algorithm makes use of the enriched features.
 
-# 1. Task
+# Tasks
 In the correction and enrichment workflow we perform the following tasks:
 
 * correction workflow
@@ -38,14 +36,13 @@ The results of the workflows are stored as a new [data module](Data) in text-fab
 which can be used along side the big dataset of the Hebrew Bible, also in text-fabric format.
 The new data module offers the corrections enrichments as new data features.
 
-## 1.1 Limitations
+## Limitations
 We restrict ourselves to verb occurrences where the verb is the nucleus of a phrase with function *predicate*. 
 There are also verb occurrences in other kinds of phrases, and these also can have complements. These cases are coded very differently in the database. See for example [Joshua 3:8](https://shebanq.ancient-data.org/hebrew/text?book=Josua&chapter=3&verse=8&version=4b&mr=m&qw=q&tp=txt_tb1&tr=hb&wget=v&qget=v&nget=v). (*and you command the priest carrying the ark* ...).
 
 An other limitation is that we restrict ourselves to verb occurrences in the root formation *Qal*.
 
 ## Corrections workflow
-
 Because the flowchart assigns meanings to verbs depending on the number and nature of complements found in their context,
 it is important that the phrases in those clauses are labeled correctly, i.e. that the
 [function](https://shebanq.ancient-data.org/shebanq/static/docs/featuredoc/features/comments/function.html)
@@ -54,3 +51,12 @@ feature for those phrases have the correct label.
 However, it is a daunting task to correct all constituents surrounding all verbs, so we have singled out some verbs for this stage. 
 This set of verbs is *open*, the workflow we implement is such that new verbs can be added easily.
 
+## Enrichment workflow
+We need higher level features that characterize the constituents (clauses and phrases) that are associated with verb occurrences.
+This we do in several stages:
+
+* we define a list of default values for higher level features, based on the existing features;
+* we apply generic enrichment logic, by taking into account computed characteristics of the constituents we find in the context;
+* we modify the generic logic by verb-dependent rules;
+* the values computed at this stage are used for "blank" enrichment sheets;
+* we draw in hand written enrichments from filled out enrichment sheets.
