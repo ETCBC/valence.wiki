@@ -182,20 +182,11 @@ This computation is just an approximation.
 #### The decision
 
 We take a decision as follows.
-The outcome is $L$ (complement is *locative*) or $I$ (complement is *indirect object*) or $C$ (complement is neither *locative* nor *indirect object*)
-
-(1) $ loc > 0 \wedge ind = 0 \Rightarrow L $
-
-(2) $ loc = 0 \wedge ind > 0 \Rightarrow I $
-
-(3) $ loc > 0 \wedge ind > 0 \wedge\ loc - 1 > ind \Rightarrow L$
-
-(4) $ loc > 0 \wedge ind > 0 \wedge\ loc + 1 < ind \Rightarrow I$
-
-(5) $ loc > 0 \wedge ind > 0 \wedge |ind - loc| <= 1 \Rightarrow C$
 
 In words:
 
 * if there are positive signals for L or I and none for the other, we choose the one for which there are positive signals;
 * if there are positive signals for both L and I, we follow the majority count, but only if the difference is at least two;
 * in all other cases we leave it at C: not necessarilty locative and not necessarily indirect object.
+
+See the [corrEnrich notebook](https://github.com/ETCBC/valence/blob/master/notebooks/corrEnrich.ipynb) for a more formal account of the decision.
