@@ -1,23 +1,23 @@
 # Legend of flowchart labels
 
 ## Labels and meanings
-label | direct objects? | indirect objects? | complements? | notes
+label | direct objects? | indirect objects | complements? | notes
 ---|---|---|---|---
 -- | none | none | none | the verb stands on its own
--i | none | yes  | irrelevant | see note 1
--b | none | none | benefactive adjunct | see note 2
--p | none | none | locative | see note 3
--c | none | none | other | see note 4
-d- | exactly one | none | none
-di | exactly one | yes  | irrelevant | see note 1
-db | exactly one | none | benefactive adjunct | see note 2
-dp | exactly one | none | locative | see note 3
-dc | exactly one | none | other | see note 4
-n. | multiple, the non-principal is an NP | | | see note 5, 6, 7
-l. | multiple, the non-principal is an L-complement | | | see note 5, 6, 7, 8
-k. | multiple, the non-principal is an K-complement | | | see note 5, 6, 7, 8
-i. | multiple, the non-principal is an *infinitive object clause* | | | see note 5, 6, 7, 9
-c. | multiple, the non-principal is a normal *object clause* | | | see note 5, 6, 7, 10
+-i | none | *indirect object*  | irrelevant | see note 1
+-b | none | none | *benefactive* adjunct | see note 2
+-p | none | none | *locative* | see note 3
+-c | none | none | other *complement* | see note 4
+d- | exactly one *direct object* | none | none
+di | exactly one *direct object* | *indirect object*  | irrelevant | see note 1
+db | exactly one *direct object* | none | *benefactive* adjunct | see note 2
+dp | exactly one *direct object* | none | *locative* | see note 3
+dc | exactly one *direct object* | none | other *complement* | see note 4
+n. | *principal direct object* + *NP-object* | | | see note 5, 6, 7
+l. | *principal direct object* + *L-object* | | | see note 5, 6, 7, 8
+k. | *principal direct object* + *K-object* | | | see note 5, 6, 7, 8
+i. | *principal direct object* + *infinitive object clause* | | | see note 5, 6, 7, 9
+c. | *principal direct object* + normal *object clause* | | | see note 5, 6, 7, 10
 
 ## Notes
 

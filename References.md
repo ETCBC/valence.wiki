@@ -22,6 +22,5 @@ Ed. Athalya Brenner-Idan.
 [Text-Fabric](https://github.com/ETCBC/text-fabric)
 [Text-Fabric-Data](https://github.com/ETCBC/text-fabric-data)
 [Text-Fabric-Data-Legacy](https://github.com/ETCBC/text-fabric-data-legacy)
-
 Github repositories with a complete set of data and tools to process the text and linguistic annotations
 of the Hebrew Bible.
