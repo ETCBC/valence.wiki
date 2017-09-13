@@ -9,7 +9,7 @@ Analysing Valence Patterns in Biblical Hebrew: Theoretical Questions and Analyti
 (Janet Dyk 2014)
 Deportation or Forgiveness in Hosea 1.6? Verb Valence Patterns and Translation Proposals.
 *The Bible Translator 2014, Vol. 65(3) 235–279*.
-[pdf](http://tbt.sagepub.com/content/65/3/235.full.pdf?ijkey=VK2CEHvVrvSGA5B&keytype=finite)
+[pdf](http://tbt.sagepub.com/content/65/3/235.full.pdf?key=VK2CEHvVrvSGA5B&keytype=finite)
 
 (Janet Dyk 2014)
 Traces of Valence Shift in Classical Hebrew.
