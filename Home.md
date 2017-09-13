@@ -6,15 +6,26 @@
 # Verbal valence
 Here we explain the idea of using verbal valence for differentiating between verb meanings, and we show an implementation of that idea in software, using the ETCBC linguistic text database of the Hebrew Bible as source, and the website SHEBANQ as place to show results.
 
+## Authors
+Janet Dyk and Dirk Roorda
+
+More ... [Authors](Authors)
+
 ## Idea and Discussion
 The basic idea is simple, but there are a few challenges when implementing those.
 
 Read more ... [Discussion](Discussion)
 
+## References
+
+Articles that contain a fuller exposition of the ideas behind the flow charts.
+
+[References](References)
+
 ## Sources
 Everything that is needed to reproduce the results is available as open source software and as open data.
 
-Read more ... [README](https://github.com/ETCBC/valence)
+Read more ... [Sources](Sources)
 
 ## Legend
 Our program analyses the context of each verb occurrence.

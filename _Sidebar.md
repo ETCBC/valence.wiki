@@ -1,7 +1,11 @@
 
 * [Home](Home)
 * [Discussion](Discussion)
+* [Workflows](Workflows)
+* [Data](Data)
 * [Sources](Sources)
+* [References](Sources)
+* [Authors](Authors)
 
 ### [Legend](Legend)
 
