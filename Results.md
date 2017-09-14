@@ -5,7 +5,7 @@ The primary result form is a
 [module of text-fabric data features](https://github.com/ETCBC/valence/tree/master/tf/4b)
 that can be used alongside the
 [text-fabric version of the Hebrew Text Database 4b](https://github.com/ETCBC/text-fabric-data-legacy/tree/master/hebrew/etcbc4b).
-We show in a [tutorial notebook]() how you can make use of this data.
+We show in a [tutorial notebook](https://github.com/ETCBC/valence/blob/master/notebooks/senses.ipynb) how you can make use of this data.
 
 ### Tutorial notebook
 We have written a
