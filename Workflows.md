@@ -6,7 +6,7 @@ on verbs, we need to correct some coding errors.
 
 We also need to enrich constituents surrounding the 
 verb occurrences with higher level features, that can be used
-as input for the flow chart decisions.
+as input for the flowchart decisions.
 
 The notebook
 [corrEnrich](https://github.com/ETCBC/valence/blob/master/notebooks/corrEnrich.ipynb)

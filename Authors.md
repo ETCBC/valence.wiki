@@ -2,7 +2,7 @@
 * [Janet Dyk](mailto:j.w.dyk@vu.nl) -
   [VU ETCBC](https://www.godgeleerdheid.vu.nl/en/research/institutes-and-centres/eep-talstra-centre-for-bible-and-computer/index.aspx) -
   linguistic researcher in Biblical Hebrew -
-  author of the *flow charts*;
+  author of the *flowcharts*;
 * [Dirk Roorda](mailto:dirk.roorda@dans.knaw.nl) -
   [DANS](https://dans.knaw.nl/en/front-page?set_language=en) -
   wrote the Jupyter notebooks to identify the valence patterns -

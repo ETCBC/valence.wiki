@@ -26,7 +26,7 @@ by better ones.
  
 Moreover, the stance of the ETCBC encoders is objectivistic: a piece of markup is applied only when there
 is objective, measured evidence to do so.
-On the other hand, the traits needed by the flow charts to base decisions on, are often at a higher level of interpretation.
+On the other hand, the traits needed by the flowcharts to base decisions on, are often at a higher level of interpretation.
 For example, the notion of *indirect object* is not present in the ETCBC encoding.
 
 We have met this challenge by enriching the encoding with a bunch of higher level features, that we compute from the ensemble
