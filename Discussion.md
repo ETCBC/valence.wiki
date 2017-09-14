@@ -39,14 +39,14 @@ extra layer of complexity, especially when the vocabulary of the enrichments is 
 
 ## Target language dependency
 
-When talking about the meanings of Hebrew verbs in English, the verbal valency patterns in the Enlish language interfere with those
+When talking about the meanings of Hebrew verbs in English, the verbal valence patterns in the Enlish language interfere with those
 in the Hebrew language. 
 This hampers a clear organization of meanings of Hebrew verbs in their own terms, and may camouflage complexities in Hebrew meanings,
 or complicate simple meaning structures.
 
-We deal with this challenge by decoupling the valency patterns from the meanings. 
-So, for each verb context, we annotate its valency pattern, categorize the relevant bits of context, and leave it there.
-For selected verbs, we have an explicit map from valency patterns to meanings in English, a.k.a. the *flowchart*. 
+We deal with this challenge by decoupling the valence patterns from the meanings. 
+So, for each verb context, we annotate its valence pattern, categorize the relevant bits of context, and leave it there.
+For selected verbs, we have an explicit map from valence patterns to meanings in English, a.k.a. the *flowchart*. 
 For those verbs, we will insert a link to the flowchart of that verb.
 
 # Direct objects

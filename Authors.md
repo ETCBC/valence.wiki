@@ -5,7 +5,7 @@
   author of the *flow charts*;
 * [Dirk Roorda](mailto:dirk.roorda@dans.knaw.nl) -
   [DANS](https://dans.knaw.nl/en/front-page?set_language=en) -
-  wrote the Jupyter notebooks to identify the valency patterns -
+  wrote the Jupyter notebooks to identify the valence patterns -
   wrote [Text-Fabric](https://github.com/ETCBC/text-fabric) as well.
 
 The notebooks

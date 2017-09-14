@@ -18,7 +18,7 @@ Secondly, we show the results in
 [SHEBANQ](https://shebanq.ancient-data.org/hebrew/note?version=4b&id=Mnx2YWxlbmNl&tp=txt_tb1&nget=v),
 the website of the ETCBC that exposes its Hebrew Text Database in such a way
 that users can query it, save their queries, add manual annotations and even upload bulks of generated annotations.
-This last thing is exactly what we do: the valency results are visible in SHEBANQ in notes view, so that every outcome can be viewed in context.
+This last thing is exactly what we do: the valence results are visible in SHEBANQ in notes view, so that every outcome can be viewed in context.
 
 #### Note on persistency
 The link above is a persistent link to the *valence* annotation set on SHEBANQ.
@@ -35,7 +35,7 @@ Some of them can also bulk upload large sets of nodes.
 ##### Notes overview page
 All notes show up on the [notes page](https://shebanq.ancient-data.org/hebrew/notes).
 
-![valency](Images/valnotes.png)
+![valence](Images/valnotes.png)
 
 By checking note sets you *mute* them, so they do not show up among the lines.
 If you want to concentrate on the valence notes, mute all other note sets.
