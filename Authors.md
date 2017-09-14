@@ -10,6 +10,7 @@
 
 The notebooks
 [corrEnrich](https://github.com/ETCBC/valence/blob/master/notebooks/corrEnrich.ipynb)
+and
 [flowchart](https://github.com/ETCBC/valence/blob/master/notebooks/flowchart.ipynb)
 are by [Dirk Roorda](dirk.roorda@dans.knaw.nl) following the ideas of 
 [Janet Dyk](j.w.dyk@vu.nl) during joint work on the 

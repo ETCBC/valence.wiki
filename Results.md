@@ -1,5 +1,14 @@
 ## Results
-We show the results in 
+
+### Text-Fabric data module
+The primary result form is a
+[module of text-fabric data features](https://github.com/ETCBC/valence/tree/master/tf/4b)
+that can be used alongside the
+[text-fabric version of the Hebrew Text Database 4b](https://github.com/ETCBC/text-fabric-data-legacy/tree/master/hebrew/etcbc4b).
+We show in a [tutorial notebook]() how you can make use of this data.
+
+### SHEBANQ bulk annotations
+Secondly, we show the results in 
 [SHEBANQ](https://shebanq.ancient-data.org/hebrew/note?version=4b&id=Mnx2YWxlbmNl&tp=txt_tb1&nget=v),
 the website of the ETCBC that exposes its Hebrew Text Database in such a way
 that users can query it, save their queries, add manual annotations and even upload bulks of generated annotations.

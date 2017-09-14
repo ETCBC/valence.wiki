@@ -41,7 +41,10 @@ For some verbs we have concrete flowcharts, mapping the *label* to meanings.
 See the *side bar* for a list of verbs with a flow chart.
 
 ## Results
-The results of context analysis are stored as
+The results of context analysis and flowchart are
+stored as a bunch of features in a [text-fabric module](https://github.com/ETCBC/valence/tree/master/tf/4b).
+
+Moreover, the information is also converted to a set of
 [annotations](https://shebanq.ancient-data.org/hebrew/note?version=4b&id=Mnx2YWxlbmNl&tp=txt_tb1&nget=v)
 to the website
 [SHEBANQ](https://shebanq.ancient-data.org)
