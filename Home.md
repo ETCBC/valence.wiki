@@ -11,25 +11,25 @@ The results show up next to the Hebrew text on the website SHEBANQ as inline ann
 
 ## Authors
 Janet Dyk and Dirk Roorda
-... [Authors](Authors)
+... [more](Authors)
 
 ## Idea and Discussion
 The basic idea is simple, but there are a number of pitfalls in the implementation of it
-... [Discussion](Discussion)
+... [more](Discussion)
 
 ## References
 See a few articles that contain a fuller exposition of the ideas behind the flowcharts
-... [References](References)
+... [more](References)
 
 ## Sources
 Everything that is needed to reproduce the results is available as open source software and as open data
-... [Sources](Sources)
+... [more](Sources)
 
 ## Legend
 Our program analyses the context of each verb occurrence.
 The result of the analysis is a *sense label*,
 which codes the number and nature of the constituents found in the context.
-... [Legend](Legend)
+... [more](Legend)
 
 ## Flowcharts
 For some verbs we have concrete flowcharts, mapping the *sense labels* to meanings.
@@ -39,5 +39,5 @@ See the *side bar* for a list of verbs with a flowchart.
 We deliver the results of our efforts as new data,
 in several formats.
 We show them on a website, and we make them available for offline usage.
-... [Results](Results)
+... [more](Results)
 
