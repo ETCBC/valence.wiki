@@ -1,7 +1,7 @@
-# Data module VALENCE
-
-## Intended usage
-This project delivers a new text-fabric data module with verbal valence data, to be used alongside the
+# Data module for text-fabric
+This project delivers a new
+[text-fabric]((https://github.com/ETCBC/valence/wiki)
+data module with verbal valence data, to be used alongside the
 big ETCBC data set of the Hebrew Bible text and linguistics, version 4b.
 
 The new module resides in this repository, at [this location](https://github.com/ETCBC/valence/tree/master/tf/4b).
@@ -73,3 +73,21 @@ value | description
 `instrument`              | instrumental complement/adjunct
 `manner`                  | complement/adjunct of manner
 
+# Annotation set for SHEBANQ
+We have bulk-uploaded a set of annotations to the website
+[SHEBANQ](https://shebanq.ancient-data.org).
+This set is a
+[CSV file in this repo](https://github.com/ETCBC/valence/blob/master/annotations/valenceNotes.csv).
+
+It has a row for each assignment of a sense label to a verb.
+The fields of the rows adhere to a format
+[specified by SHEBANQ](https://shebanq.ancient-data.org/hebrew/notes).
+
+The text of each annotation specifies
+* the verb occurrence;
+* the sense label of the verb in this context;
+* a link to the flowchart of this verb if there is one, otherwise a link to the
+  [legend of sense labels](https://github.com/ETCBC/valence/wiki/Legend);
+* a list with the names and values of the key constituents on which the choice of sense label has been based.
+
+All constituents are given as a number referring to a phrase or clause in the context and a sequence of glosses in English.

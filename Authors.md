@@ -1,4 +1,3 @@
-# Authors
 * [Janet Dyk](mailto:j.w.dyk@vu.nl) -
   [VU ETCBC](https://www.godgeleerdheid.vu.nl/en/research/institutes-and-centres/eep-talstra-centre-for-bible-and-computer/index.aspx) -
   linguistic researcher in Biblical Hebrew -
