@@ -1,6 +1,6 @@
 # Data module for text-fabric
 This project delivers a new
-[text-fabric]((https://github.com/ETCBC/valence/wiki)
+[text-fabric](https://github.com/ETCBC/valence/wiki)
 data module with verbal valence data, to be used alongside the
 big ETCBC data set of the Hebrew Bible text and linguistics, version 4b.
 
@@ -19,10 +19,10 @@ name | workflow | values | description
 `s_manual`     | enrichment | undefined, empty, or `y` | only defined for phrases that occur in a enrichment sheet, empty if no enrichment has been entered in that sheet, `y` otherwise
 `predication`  | enrichment | see table *predication* below | main classification of the verbal function
 `valence`      | enrichment | see table *valence* below | main classification of the verbal valence
-`grammatical`  | enrichment | see table *grammatical* below | indicates that constituent is subject or object, with a fine distinction between kinds of objects
+`grammatical`  | enrichment | see table *grammatical* below | indicates that the constituent is subject or object, with a fine distinction between kinds of objects
 `original`     | enrichment | see table *grammatical* below | as `grammatical`, but these are default values, before more sophisticated enrichment logic has been applied
-`lexical`      | enrichment | see table *lexical* below | indicates that constituent carries certain semantic characteristics based on lexical information
-`semantic`     | enrichment | see table *semantic* below | indicates that constituent carries certain semantic characteristics, not based on lexical information
+`lexical`      | enrichment | see table *lexical* below | indicates that the constituent carries certain semantic characteristics based on lexical information
+`semantic`     | enrichment | see table *semantic* below | indicates that the constituent carries certain semantic characteristics, based on other than lexical information
 
 ## Enrichment values
 
@@ -52,9 +52,9 @@ value | description
 `direct_object`           | direct object in case there is only one
 `NP_direct_object`        | direct object in the form of a noun phrase, only if there are multiple direct objects
 `indirect_object`         | indirect object, not to be confused with benefactive adjuncts
-`L_object`                | complement starting with preposition `L`, having certain characteristics that marks it as functioning as a direct object, only if there are more direct objects
-`K_object`                | complement starting with preposition `K`, having certain characteristics that marks it as functioning as a direct object, only if there are more direct objects
-`infinitive_object`       | complement in the form of a clause with an infinitive predicate, only if there are more direct objects
+`L_object`                | complement starting with preposition `L`, having certain characteristics of a direct object; only if there are more direct objects
+`K_object`                | complement starting with preposition `K`, having certain characteristics of a direct object; only if there are more direct objects
+`infinitive_object`       | complement in the form of a clause with an infinitive predicate; only if there are more direct objects
 
 ### Lexical
 
