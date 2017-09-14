@@ -1,4 +1,4 @@
-# Data module for text-fabric
+# Data module
 This project delivers a new
 [text-fabric](https://github.com/ETCBC/valence/wiki)
 data module with verbal valence data, to be used alongside the
@@ -73,7 +73,7 @@ value | description
 `instrument`              | instrumental complement/adjunct
 `manner`                  | complement/adjunct of manner
 
-# Annotation set for SHEBANQ
+# Annotation set
 We have bulk-uploaded a set of annotations to the website
 [SHEBANQ](https://shebanq.ancient-data.org).
 This set is a

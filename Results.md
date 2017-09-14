@@ -1,9 +1,10 @@
 # Text-Fabric data module
-The primary result form is a
+The primary result is a
 [module of text-fabric data features](https://github.com/ETCBC/valence/tree/master/tf/4b)
 that can be used alongside the
 [text-fabric version of the Hebrew Text Database 4b](https://github.com/ETCBC/text-fabric-data-legacy/tree/master/hebrew/etcbc4b).
-We show in a [tutorial notebook](https://github.com/ETCBC/valence/blob/master/notebooks/senses.ipynb) how you can make use of this data.
+
+See the [specification](Data#data-module) of these features.
 
 # Tutorial notebook
 We have written a
@@ -64,4 +65,5 @@ You can also export the notes as csv, or view them in a chart.
 
 However, if you want to download the complete valence note set as csv, you can also get the source
 of those notes, just before they were bulk-imported in SHEBANQ.
-There are [here on Github](https://github.com/ETCBC/valence/tree/master/annotations).
+
+See the [specification](Data#annotation-set) of these annotations.
