@@ -1,5 +1,3 @@
-# References
-
 (Janet Dyk, Reinoud Oosting and Oliver Glanz, 2014) 
 Analysing Valence Patterns in Biblical Hebrew: Theoretical Questions and Analytic Frameworks.
 *J. of Northwest Semitic Languages, vol. 40 (2014), no. 1, pp. 43-62*.

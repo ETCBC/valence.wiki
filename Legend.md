@@ -1,6 +1,5 @@
-# Legend of flowchart labels
+# Flowchart labels
 
-## Labels and meanings
 label | direct objects? | indirect objects | complements? | notes
 ---|---|---|---|---
 -- | none | none | none | the verb stands on its own
@@ -19,7 +18,7 @@ k. | *principal direct object* + *K-object* | | | see note 5, 6, 7, 8
 i. | *principal direct object* + *infinitive object clause* | | | see note 5, 6, 7, 9
 c. | *principal direct object* + normal *object clause* | | | see note 5, 6, 7, 10
 
-## Notes
+# Notes
 
 1. if an indirect object is present, complements do not additionally differentiate meaning
 2. a benefactive adjunct is not the same as an indirect object

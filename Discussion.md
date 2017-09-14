@@ -1,6 +1,3 @@
-# Verbal Valence
-Study of verbal valence patterns in Biblical Hebrew. Part of the SYNVAR project.
-
 # Main idea
 
 The meaning of verbs depends critically on the number and nature of the complements found in their neighbourhood.

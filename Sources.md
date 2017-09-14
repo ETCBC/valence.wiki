@@ -1,6 +1,4 @@
-# Sources
-
-## Data
+# Data
 This work rests on the Hebrew Text Database, compiled by the 
 [ETCBC](https://www.godgeleerdheid.vu.nl/en/research/institutes-and-centres/eep-talstra-centre-for-bible-and-computer/index.aspx)
 over the years.
@@ -12,7 +10,7 @@ In order to work with it in text-fabric, we have stored a tf-version of this dat
 There is a newer version available, 4c, from [text-fabric-data](https://github.com/ETCBC/text-fabric-data),
 but 4b is the newest version that shows in SHEBANQ, hence we use 4c. 
 
-## Tools
+# Tools
 This works makes use of the tool
 [text-fabric](https://github.com/ETCBC/text-fabric), which is a
 [data model](https://github.com/ETCBC/text-fabric/wiki/Data-model),
@@ -23,7 +21,7 @@ This tool is employed in two *Jupyter notebooks*, residing in this
 [repository](https://github.com/ETCBC/valence/tree/master/notebooks).
 These notebooks are executable, self documenting Python programs.
 
-## Wiki
+# Wiki
 This github repository has an associated **wiki** which contains the flowcharts of individual verbs.
 You are reading it now. See the sidebar for a list of flowcharts.
 

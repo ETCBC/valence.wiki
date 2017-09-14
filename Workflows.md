@@ -1,5 +1,4 @@
 # Correction and enrichment
-
 In order to do
 [flowchart analysis](https://github.com/ETCBC/valence/blob/master/notebooks/flowchart.ipynb)
 on verbs, we need to correct some coding errors.
@@ -42,7 +41,7 @@ There are also verb occurrences in other kinds of phrases, and these also can ha
 
 An other limitation is that we restrict ourselves to verb occurrences in the root formation *Qal*.
 
-## Corrections workflow
+## Correction workflow
 Because the flowchart assigns meanings to verbs depending on the number and nature of complements found in their context,
 it is important that the phrases in those clauses are labeled correctly, i.e. that the
 [function](https://shebanq.ancient-data.org/shebanq/static/docs/featuredoc/features/comments/function.html)
