@@ -140,7 +140,7 @@ We will give the phrase objects the grammatical label `NP_direct_object`.
 ### Complements as LK Objects
 
 In some cases, a complement functions as objects, such as in
-[Genesis 21:13](https://shebanq.ancient-data.org/hebrew/text?nget=v&chapter=21&book=Genesis&qw=n&tp=txt_tb1&version=4b&mr=m)
+[Genesis 21:13](https://shebanq.ancient-data.org/hebrew/text?nget=v&verse=13&chapter=21&book=Genesis&qw=n&tp=txt_tb1&version=4b&mr=m)
 *I make him (into) a people*.
 
 Candidates are those complements that: 
