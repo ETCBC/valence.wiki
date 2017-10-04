@@ -17,8 +17,9 @@ Ed. Athalya Brenner-Idan.
 [book behind pay-wall](http://www.sheffieldphoenix.com/showbook.asp?bkid=273)
 
 (Dirk Roorda et al. 2014-2016)
-[Text-Fabric](https://github.com/ETCBC/text-fabric)
-[Text-Fabric-Data](https://github.com/ETCBC/text-fabric-data)
-[Text-Fabric-Data-Legacy](https://github.com/ETCBC/text-fabric-data-legacy)
+[Text-Fabric](https://github.com/Dans-labs/text-fabric)
+
+(Eep Talstra, Constantijn Sikkel, Wido van Peursen, Janet Dyk, Dirk Roorda et. al.)
+[BHSA](https://github.com/ETCBC/bhsa)
 Github repositories with a complete set of data and tools to process the text and linguistic annotations
 of the Hebrew Bible.

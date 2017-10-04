@@ -1,8 +1,8 @@
 # Text-Fabric data module
 The primary result is a
-[module of text-fabric data features](https://github.com/ETCBC/valence/tree/master/tf/4b)
+[module of text-fabric data features](https://github.com/ETCBC/valence/tree/master/tf)
 that can be used alongside the
-[text-fabric version of the Hebrew Text Database 4b](https://github.com/ETCBC/text-fabric-data-legacy/tree/master/hebrew/etcbc4b).
+text-fabric version of the Hebrew Text Database, in the repository [bhsa](https://github.com/ETCBC/bhsa).
 
 See the [specification](Data#data-module) of these features.
 

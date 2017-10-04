@@ -5,13 +5,13 @@
 * [Dirk Roorda](mailto:dirk.roorda@dans.knaw.nl) -
   [DANS](https://dans.knaw.nl/en/front-page?set_language=en) -
   wrote the Jupyter notebooks to identify the valence patterns -
-  wrote [Text-Fabric](https://github.com/ETCBC/text-fabric) as well.
+  wrote [Text-Fabric](https://github.com/Dans-labs/text-fabric) as well.
 
 The notebooks
 [enrich](https://github.com/ETCBC/valence/blob/master/programs/enrich.ipynb)
 and
 [flowchart](https://github.com/ETCBC/valence/blob/master/programs/flowchart.ipynb)
-are by [Dirk Roorda](dirk.roorda@dans.knaw.nl) following the ideas of 
+are by [Dirk Roorda](https://dans.knaw.nl/en/about/organisation-and-policy/staff/roorda) following the ideas of 
 [Janet Dyk](j.w.dyk@vu.nl) during joint work on the 
 [SYNVAR](https://www.nwo.nl/en/research-and-results/research-projects/i/30/9930.html) project.
 

@@ -6,16 +6,17 @@ We use version
 [4b](https://doi.org/10.17026/dans-z6y-skyh) of 2015, which has been archived in
 [DANS](https://dans.knaw.nl/en/front-page?set_language=en)-[EASY](https://easy.dans.knaw.nl/ui/deposit) in 
 [LAF](https://www.iso.org/standard/37326.html) format.
-In order to work with it in text-fabric, we have stored a tf-version of this dataset in the github repo
-[text-fabric-data-legacy](https://github.com/ETCBC/text-fabric-data-legacy).
-There is a newer version available, 4c, from [text-fabric-data](https://github.com/ETCBC/text-fabric-data),
-but 4b is the newest version that shows in SHEBANQ, hence we use 4b. 
+In order to work with it in text-fabric, we use the text-fabric representation of this dataset in the github repo
+[BHSA](https://github.com/ETCBC/bhsa).
+There is a newer version available, `2016`, for which the notebook also works,
+but this version does not have the manual corrections in it.
+`4b` is the newest version that shows in SHEBANQ, hence we did our work using `4b`. 
 
 # Tools
 This work makes use of the tool
-[text-fabric](https://github.com/ETCBC/text-fabric), which is a
-[data model](https://github.com/ETCBC/text-fabric/wiki/Data-model),
-[file format](https://github.com/ETCBC/text-fabric/wiki/File-formats) and
+[text-fabric](https://github.com/Dans-labs/text-fabric), which is a
+[data model](https://github.com/Dans-labs/text-fabric/wiki/Data-model),
+[file format](https://github.com/Dans-labs/text-fabric/wiki/File-formats) and
 [software package](https://pypi.python.org/pypi/text-fabric) to deal with 
 ancient texts and linguistic annotations.
 

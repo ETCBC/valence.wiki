@@ -59,10 +59,10 @@ An object can be a phrase or a clause.
 
 ## Clauses as objects
 We will treat clauses marked as `Objc` by feature
-[`rela`](https://etcbc.github.io/text-fabric-data/features/hebrew/etcbc4c/rela.html)
+[`rela`](https://etcbc.github.io/bhsa/features/hebrew/2016/rela.html)
 as direct objects.
 Additionally, we identify clauses marked as `InfC` by feature
-[`typ`](https://etcbc.github.io/text-fabric-data/features/hebrew/etcbc4c/typ.html)
+[`typ`](https://etcbc.github.io/bhsa/features/hebrew/2016/typ.html)
 as direct objects if they are preceded by the preposition *L* and if there is a direct object phrase elsewhere in the clause.
 
 We will not mark all these object clauses as principal direct objects, by rules stated later on.

@@ -31,5 +31,5 @@ c. | *principal direct object* + normal *object clause* | | | see note 5, 6, 7, 
 9. An infinitive object clause is a clause starting with the prepostion `L`, having an infinitive as predicate, and not having been coded
    as an object clause.
 10. A normal object clause is a daughter clause coded as `rela=Objc`,
-    see the feature [rela](https://etcbc.github.io/text-fabric-data/features/hebrew/etcbc4c/rela)
+    see the feature [rela](https://etcbc.github.io/bhsa/features/hebrew/2016/rela)
 
