@@ -8,7 +8,7 @@ See the [specification](Data#data-module) of these features.
 
 # Tutorial notebook
 We have written a
-[senses notebook](https://github.com/ETCBC/valence/blob/master/notebooks/senses.ipynb)
+[senses notebook](https://github.com/ETCBC/valence/blob/master/programs/senses.ipynb)
 showing how the new text-fabric data module can be used.
 In the notebook we generate graphic sense profiles for the ten most common verbs.
 

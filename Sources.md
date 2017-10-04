@@ -20,7 +20,7 @@ This work makes use of the tool
 ancient texts and linguistic annotations.
 
 This tool is employed in a set of *Jupyter notebooks*, residing in this
-[repository](https://github.com/ETCBC/valence/tree/master/notebooks).
+[repository](https://github.com/ETCBC/valence/tree/master/programs).
 These notebooks are executable, self documenting Python programs.
 
 # Wiki

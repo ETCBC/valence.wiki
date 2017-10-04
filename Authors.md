@@ -8,9 +8,9 @@
   wrote [Text-Fabric](https://github.com/ETCBC/text-fabric) as well.
 
 The notebooks
-[corrEnrich](https://github.com/ETCBC/valence/blob/master/notebooks/corrEnrich.ipynb)
+[enrich](https://github.com/ETCBC/valence/blob/master/programs/enrich.ipynb)
 and
-[flowchart](https://github.com/ETCBC/valence/blob/master/notebooks/flowchart.ipynb)
+[flowchart](https://github.com/ETCBC/valence/blob/master/programs/flowchart.ipynb)
 are by [Dirk Roorda](dirk.roorda@dans.knaw.nl) following the ideas of 
 [Janet Dyk](j.w.dyk@vu.nl) during joint work on the 
 [SYNVAR](https://www.nwo.nl/en/research-and-results/research-projects/i/30/9930.html) project.

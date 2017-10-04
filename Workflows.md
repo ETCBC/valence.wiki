@@ -1,6 +1,6 @@
 # Correction and enrichment
 In order to do
-[flowchart analysis](https://github.com/ETCBC/valence/blob/master/notebooks/flowchart.ipynb)
+[flowchart analysis](https://github.com/ETCBC/valence/blob/master/programs/flowchart.ipynb)
 on verbs, we need to correct some coding errors.
 
 We also need to enrich constituents surrounding the 
@@ -8,7 +8,7 @@ verb occurrences with higher level features, that can be used
 as input for the flowchart decisions.
 
 The notebook
-[corrEnrich](https://github.com/ETCBC/valence/blob/master/notebooks/corrEnrich.ipynb)
+[enrich](https://github.com/ETCBC/valence/blob/master/programs/enrich.ipynb)
 defines a *correction* workflow and an *enrichment* workflow.
 In both workflows, spreadsheets of data are generated, to be copied and filled out manually.
 The filled out copies are read back in, and converted to additional features.

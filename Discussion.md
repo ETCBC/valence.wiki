@@ -186,4 +186,4 @@ In words:
 * if there are positive signals for both L and I, we follow the majority count, but only if the difference is at least two;
 * in all other cases we leave it at C: not necessarilty locative and not necessarily indirect object.
 
-See the [corrEnrich notebook](https://github.com/ETCBC/valence/blob/master/notebooks/corrEnrich.ipynb) for a more formal account of the decision.
+See the [enrich notebook](https://github.com/ETCBC/valence/blob/master/programs/enrich.ipynb) for a more formal account of the decision.
