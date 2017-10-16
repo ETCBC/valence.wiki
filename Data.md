@@ -1,12 +1,10 @@
 # Data module
 This project delivers a new
-[text-fabric](https://github.com/ETCBC/valence/wiki)
-data module with verbal valence data, to be used alongside the
-big ETCBC data set of the Hebrew Bible text and linguistics, in several versions.
+data module with [verbal valence data](https://github.com/ETCBC/valence/wiki),
+to be used alongside the core ETCBC data set of the Hebrew Bible
+[bhsa](https://github.com/ETCBC/bhsa).
 
 The new module resides in this repository, at [this location](https://github.com/ETCBC/valence/tree/master/tf).
-
-The main dataset is the [bhsa](https://github.com/ETCBC/bhsa/tree/master/tf).
 
 ## Feature description
 
@@ -14,7 +12,7 @@ Here is a description of the new data features.
 
 name | workflow | values | description
 -----|----------|--------|--------------
-`cfunction`    | correction | undefined, empty or values as in [`function`](https://etcbc.github.io/bhsa/features/hebrew/2016/function.html) | corrected phrase function, only defined for phrases that occur in a correction sheet, empty if no correction has been entered in that sheet, otherwise a valid phrase function code
+`cfunction`    | correction | undefined, empty or values as in [`function`](https://etcbc.github.io/bhsa/features/hebrew/2017/function.html) | corrected phrase function, only defined for phrases that occur in a correction sheet, empty if no correction has been entered in that sheet, otherwise a valid phrase function code
 `f_correction` | correction | undefined, empty, or `y` | only defined for phrases that occur in a correction sheet, empty if no correction has been entered in that sheet, `y` otherwise
 `s_manual`     | enrichment | undefined, empty, or `y` | only defined for phrases that occur in a enrichment sheet, empty if no enrichment has been entered in that sheet, `y` otherwise
 `predication`  | enrichment | see table *predication* below | main classification of the verbal function
@@ -77,7 +75,7 @@ value | description
 We have bulk-uploaded a set of annotations to the website
 [SHEBANQ](https://shebanq.ancient-data.org).
 This set is a
-[CSV file in this repo](https://github.com/ETCBC/valence/blob/master/annotations/valenceNotes.csv).
+[CSV file in this repo](https://github.com/ETCBC/valence/blob/master/shebanq/valenceNotes.csv).
 
 It has a row for each assignment of a sense label to a verb.
 The fields of the rows adhere to a format

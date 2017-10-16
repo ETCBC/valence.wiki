@@ -1,6 +1,6 @@
 # Data
 This work rests on the Hebrew Text Database, compiled by the 
-[ETCBC](https://www.godgeleerdheid.vu.nl/en/research/institutes-and-centres/eep-talstra-centre-for-bible-and-computer/index.aspx)
+[ETCBC](https://www.etcbc.nl)
 over the years.
 We use version
 [4b](https://doi.org/10.17026/dans-z6y-skyh) of 2015, which has been archived in
@@ -8,9 +8,8 @@ We use version
 [LAF](https://www.iso.org/standard/37326.html) format.
 In order to work with it in text-fabric, we use the text-fabric representation of this dataset in the github repo
 [BHSA](https://github.com/ETCBC/bhsa).
-There is a newer version available, `2016`, for which the notebook also works,
-but this version does not have the manual corrections in it.
-`4b` is the newest version that shows in SHEBANQ, hence we did our work using `4b`. 
+There are a newer version available, `2016` and `2017`, for which the notebook also works,
+but these versions do not have the manual corrections.
 
 # Tools
 This work makes use of the tool
