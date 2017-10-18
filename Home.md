@@ -7,7 +7,7 @@
 We apply the idea of using verbal valence for differentiating between verb meanings,
 by implementing it in a program.
 We use the ETCBC linguistic text database of the Hebrew Bible as source.
-The results show up next to the Hebrew text on the website SHEBANQ as inline annotations.
+The results show up next to the Hebrew text on the website SHEBANQ as in-line annotations.
 
 ## Authors
 Janet Dyk and Dirk Roorda

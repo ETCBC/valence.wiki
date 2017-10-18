@@ -36,14 +36,14 @@ extra layer of complexity, especially when the vocabulary of the enrichments is 
 
 ## Target language dependency
 
-When talking about the meanings of Hebrew verbs in English, the verbal valence patterns in the Enlish language interfere with those
+When talking about the meanings of Hebrew verbs in English, the verbal valence patterns in the English language interfere with those
 in the Hebrew language. 
 This hampers a clear organization of meanings of Hebrew verbs in their own terms, and may camouflage complexities in Hebrew meanings,
 or complicate simple meaning structures.
 
 We deal with this challenge by decoupling the valence patterns from the meanings. 
 So, for each verb context, we annotate its valence pattern, categorize the relevant bits of context, and leave it there.
-For selected verbs, we have an explicit map from valence patterns to meanings in English, a.k.a. the *flowchart*. 
+For selected verbs, we have an explicit map from valence patterns to meanings in English, a.k.a. a *flowchart*. 
 For those verbs, we will insert a link to the flowchart of that verb.
 
 # Direct objects
@@ -73,7 +73,7 @@ There are many cases where there is a direct object without it being marked as s
 Those are cases where there are no objective, unambiguous signals for a direct object.
 We call them *implied objects*. Examples: 
 
-* the relativum in relative clauses
+* the relative pronoun in relative clauses
 * complements starting with MN (from) or L (to)
 * assumed objects: objects that figure in the context, but do not have a concrete presence in the clause under
   consideration
@@ -184,6 +184,6 @@ In words:
 
 * if there are positive signals for L or I and none for the other, we choose the one for which there are positive signals;
 * if there are positive signals for both L and I, we follow the majority count, but only if the difference is at least two;
-* in all other cases we leave it at C: not necessarilty locative and not necessarily indirect object.
+* in all other cases we leave it at C: not necessarily locative and not necessarily indirect object.
 
 See the [enrich notebook](https://github.com/ETCBC/valence/blob/master/programs/enrich.ipynb) for a more formal account of the decision.

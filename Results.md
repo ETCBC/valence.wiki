@@ -19,7 +19,7 @@ the website of the ETCBC that exposes its Hebrew Text Database in such a way
 that users can query it, save their queries, add manual annotations and even upload bulks of generated annotations.
 This last thing is exactly what we do: the valence results are visible in SHEBANQ in notes view, so that every outcome can be viewed in context.
 
-## Note on persistency
+## Note on persistence
 The link above is a persistent link to the *valence* annotation set on SHEBANQ.
 
 However, the annotations themselves are still subject to change, because the underlying work of encoding, correction and enrichment is
@@ -49,7 +49,7 @@ You then go to pages with all verses that have a note of this set attached.
 If you are logged in, you can add remarks in free text. Just start typing in one of the new note boxes.
 Hint: use the keyword `val_note` for your manual notes to valence, then other users can see all relevant information about valence together.
 
-By clicking on the status symbol you can cycle through different display styles and colors for your note.
+By clicking on the status symbol you can cycle through different display styles and colours for your note.
 Do not forget to save when you are done!
 
 See also the SHEBANQ help on notes:
@@ -61,9 +61,9 @@ In order to see the actual notes, you may have to click the comment icons next t
 If you click the comment icon that sits above all verses, notes are fetched for all verses on that page.
 
 ### Exporting notes
-You can also export the notes as csv, or view them in a chart.
+You can also export the notes as CSV, or view them in a chart.
 
-However, if you want to download the complete valence note set as csv, you can also get the source
+However, if you want to download the complete valence note set as CSV, you can also get the source
 of those notes, just before they were bulk-imported in SHEBANQ.
 
 See the [specification](Data#annotation-set) of these annotations.

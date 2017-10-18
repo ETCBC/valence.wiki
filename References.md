@@ -2,7 +2,7 @@
 Analysing Valence Patterns in Biblical Hebrew: Theoretical Questions and Analytic Frameworks.
 *J. of Northwest Semitic Languages, vol. 40 (2014), no. 1, pp. 43-62*.
 [pdf abstract](http://academic.sun.ac.za/jnsl/Volumes/JNSL%2040%201%20abstracts%20and%20bookreview.pdf)
-[pdf fulltext (author's copy with deviant page numbering)](https://shebanq.ancient-data.org/static/docs/methods/2014_Dyk_jnsl.pdf)
+[pdf full-text (author's copy with deviant page numbering)](https://shebanq.ancient-data.org/static/docs/methods/2014_Dyk_jnsl.pdf)
 
 (Janet Dyk 2014)
 Deportation or Forgiveness in Hosea 1.6? Verb Valence Patterns and Translation Proposals.
@@ -21,5 +21,5 @@ Ed. Athalya Brenner-Idan.
 
 (Eep Talstra, Constantijn Sikkel, Wido van Peursen, Janet Dyk, Dirk Roorda et. al.)
 [BHSA](https://github.com/ETCBC/bhsa)
-Github repositories with a complete set of data and tools to process the text and linguistic annotations
+GitHub repositories with a complete set of data and tools to process the text and linguistic annotations
 of the Hebrew Bible.

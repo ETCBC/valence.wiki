@@ -43,7 +43,7 @@ An other limitation is that we restrict ourselves to verb occurrences in the roo
 
 ## Correction workflow
 Because the flowchart assigns meanings to verbs depending on the number and nature of complements found in their context,
-it is important that the phrases in those clauses are labeled correctly, i.e. that the
+it is important that the phrases in those clauses are labelled correctly, i.e. that the
 [function](https://etcbc.github.io/bhsa/features/hebrew/2017/function.html)
 feature for those phrases have the correct label.
 
