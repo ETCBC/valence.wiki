@@ -1,6 +1,6 @@
 # Flowchart labels
 
-### N.B. These labels can be used in SHEBANQ Queries
+###### N.B. These labels can be used in SHEBANQ Queries
 
 label | direct objects? | indirect objects | complements? | notes
 ---|---|---|---|---
